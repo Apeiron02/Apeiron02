@@ -49,6 +49,5 @@ Check out my [GitHub profile](https://github.com/Apeiron02) for more projects an
 
 ---
 
-_“Code is like humor. When you have to explain it, it’s bad.”_
 
 Feel free to reach out or collaborate on exciting projects!
