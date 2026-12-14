@@ -14,14 +14,15 @@ and software engineering.
 
 ## Projects
 
-**[Orca Siri bridge](https://github.com/Apeiron02/orca-siri)** · JavaScript
+**[Orca Siri bridge](https://github.com/Apeiron02/orca-siri)** · JavaScript\
 Talk to AI coding agents with Siri: give a task by voice, hear a short summary of the reply.
 
-**[Yol Arkadaşım](https://github.com/Apeiron02/YolArkadasimProjesi)** · Python, Django
+**[Yol Arkadaşım](https://github.com/Apeiron02/YolArkadasimProjesi)** · Python, Django\
 Route planner for electric vehicle drivers: charging stations, range and charging cost.
 
-**[EVPriceMobile](https://github.com/Apeiron02/EVPriceMobile)** · React Native
+**[EVPriceMobile](https://github.com/Apeiron02/EVPriceMobile)** · React Native\
 Mobile app for EV trips: route planning, charging stations and cost calculation.
+
 
 ## Skills
 
