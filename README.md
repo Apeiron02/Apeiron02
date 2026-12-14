@@ -1,53 +1,40 @@
-# 👋 Hi, I'm Apeiron02
+# Hi, I'm Muhammed Yusuf Karaman 👋
 
-**Muhammed Yusuf Karaman**  
-Software Engineering Student @ Fırat University
+**Applied AI Engineer @ Fulcrum** · Istanbul
 
----
+I work in applied AI and forward deployed engineering, taking projects from requirements
+to delivery. I like bridging business needs and technical solutions through AI, APIs, SQL
+and software engineering.
 
-## 🚀 About Me
+## Experience
 
-I'm a passionate software engineering student at Fırat University, dedicated to exploring the world of technology and innovation. My main interests and areas of study include:
+- **Applied AI Engineer**, Fulcrum · Jan 2026 – present
+- **Applied AI Engineer** (part-time), BA-WORKS · Sep – Dec 2025
+- **AI Applications Intern**, BA-WORKS · Jul – Sep 2025
 
-- **Business Analysis**
-- **Data Analysis**
-- **Vibe Coding**
-- **Artificial Intelligence Applications**
+## Projects
 
-I enjoy blending analytical thinking with creative coding to build impactful solutions.
+**[Orca Siri bridge](https://github.com/Apeiron02/orca-siri)** · JavaScript
+Talk to AI coding agents with Siri: give a task by voice, hear a short summary of the reply.
 
----
+**[Yol Arkadaşım](https://github.com/Apeiron02/YolArkadasimProjesi)** · Python, Django
+Route planner for electric vehicle drivers: charging stations, range and charging cost.
 
-## 🛠️ Skills
+**[EVPriceMobile](https://github.com/Apeiron02/EVPriceMobile)** · React Native
+Mobile app for EV trips: route planning, charging stations and cost calculation.
 
-- **Programming Languages:** Python, JavaScript, HTML
-- **Data Analysis & Visualization:** Pandas, NumPy, Matplotlib
-- **Web Development:** Django, Flask, HTML/CSS
-- **Mobile Development:** React Native, JavaScript
-- **AI & Machine Learning:** (Exploring various frameworks and tools)
-- **Project Management & Collaboration:** Git, GitHub
+## Skills
 
-*My skills are continually evolving as I work on diverse projects and explore new technologies.*
+- **Development:** Python, JavaScript, SQL, Java, C#, Django, React Native
+- **Data:** Power BI, Pandas, NumPy, data visualization
+- **Analysis & delivery:** business analysis, process management, Visio, Agile/Scrum, software testing
 
----
+## Education & training
 
-## 📚 Featured Projects
+- Software Engineering, Fırat University (2022 – 2026)
+- ISTQB Foundation software tester training, Keytorc (2026)
+- IIBA CBAP business analyst training, BA-WORKS (2026)
 
-- [Yol Arkadaşım Projesi](https://github.com/Apeiron02/YolArkadasimProjesi)  
-  _A Python-based project focused on travel companionship and logistics._
+## Contact
 
-- [EV Price Mobile](https://github.com/Apeiron02/EVPriceMobile)  
-  _A mobile app leveraging JavaScript to estimate and compare electric vehicle prices._
-
-Check out my [GitHub profile](https://github.com/Apeiron02) for more projects and contributions!
-
----
-
-## 🌐 Connect with Me
-
-- [LinkedIn](https://www.linkedin.com/in/muhammed-yusuf-karaman/)
-
----
-
-
-Feel free to reach out or collaborate on exciting projects!
+[LinkedIn](https://www.linkedin.com/in/muhammed-yusuf-karaman/)
